@@ -1,0 +1,21 @@
+{
+  "name": "event-ticketing-dapp",
+  "version": "1.0.0",
+  "description": "ERC721 Event Ticketing DApp (Truffle + Ganache + Web3.js)",
+  "scripts": {
+    "test": "npx truffle test",
+    "compile": "npx truffle compile",
+    "migrate": "npx truffle migrate --reset --network development",
+    "start:ganache": "npx ganache-cli --deterministic --chainId 1337 --networkId 1337 --blockTime 0 -p 8545 -l 10000000",
+    "lint": "npm run compile"
+  },
+  "devDependencies": {
+    "ganache-cli": "^6.12.2",
+    "truffle": "^5.11.5"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^4.9.6",
+    "truffle-assertions": "^0.9.2",
+    "web3": "^1.8.0"
+  }
+}

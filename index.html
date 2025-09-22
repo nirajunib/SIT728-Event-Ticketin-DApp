@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Event Ticketing DApp</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav>
+    <h2>🎟️ Event Ticketing</h2>
+    <button id="connectBtn">Connect Wallet</button>
+  </nav>
+
+  <main>
+    <!-- Create Event -->
+    <section>
+  <h3>Create Event</h3>
+  <input id="eventName" placeholder="Event Name" />
+  <input id="eventDate" type="datetime-local" />
+  <input id="eventPrice" placeholder="Price (ETH)" />
+  <input id="eventCap" placeholder="Capacity" />
+  <button id="createEventBtn">Create</button>
+</section>
+
+    <!-- Events List -->
+    <section>
+      <h3>Available Events</h3>
+      <div id="events"></div>
+    </section>
+
+    <!-- My Tickets -->
+    <section>
+      <h3>My Tickets</h3>
+      <div id="myTickets"></div>
+    </section>
+  </main>
+
+  
+  <script src="https://cdn.jsdelivr.net/npm/ethers@5.7.2/dist/ethers.umd.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
